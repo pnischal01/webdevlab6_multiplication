@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<head>
+    <title>web dev6</title>
+    <style>
+        *{
+            text-align: center;
+            background-color: rgb(23, 3, 51);
+            color: white;
+        }
+        h1{
+            color: antiquewhite;
+        }
+    </style>
+</head>
+<body>
+    <h1>Multiplication Table</h1>
+    <p>Number <input type="text" id="a" placeholder="enter the number"></p>
+    
+    <button onclick="table()">generate table</button>
+    <div id="result"></div>
+
+
+
+
+    <script>
+        function table(){
+            let n=document.getElementById("a").value;
+            let output="";
+
+            for (let i=1;i<=10;i++) {
+                output+=n+" * "+i+" = "+(n*i)+"<br>";
+            }
+
+            document.getElementById("result").innerHTML = output;
+        }
+
+    </script>
+</body>
+</html>
